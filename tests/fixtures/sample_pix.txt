@@ -1,0 +1,14 @@
+Comprovante de transferencia
+04 NOV 2025 - 18:10:21
+R$ 300,00
+Pix
+
+Destino
+Nome
+Clinica Exemplo Ltda.
+CNPJ
+00000000000100
+
+Origem
+Nome
+Beneficiario A

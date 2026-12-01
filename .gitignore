@@ -1,0 +1,17 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+data/
+*.db
+.playwright/
+dist/
+*.egg-info/
+.DS_Store
+credentials.json
+**/google_token.json
+providers.local.json
+*.local.json

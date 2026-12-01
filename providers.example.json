@@ -1,0 +1,46 @@
+{
+  "beneficiario_a": {
+    "key": "beneficiario_a",
+    "display_name": "Beneficiario A",
+    "folder_name": "BeneficiarioA",
+    "portal_label": "BENEFICIARIO A",
+    "sheet_tab": "BeneficiarioA",
+    "provider": {
+      "legal_name": "CLINICA EXEMPLO LTDA",
+      "cnpj": "00000000000000",
+      "professional_name": "Profissional Exemplo",
+      "conselho": "CRP",
+      "conselho_numero": "00/000000",
+      "conselho_uf": "SP",
+      "cep": "00000000",
+      "endereco": "RUA EXEMPLO",
+      "numero": "0",
+      "complemento": "",
+      "bairro": "CENTRO",
+      "municipio": "Sao Paulo",
+      "uf": "SP"
+    }
+  },
+  "beneficiario_b": {
+    "key": "beneficiario_b",
+    "display_name": "Beneficiario B",
+    "folder_name": "BeneficiarioB",
+    "portal_label": "BENEFICIARIO B",
+    "sheet_tab": "BeneficiarioB",
+    "provider": {
+      "legal_name": "CLINICA EXEMPLO 2 LTDA",
+      "cnpj": "11111111000111",
+      "professional_name": "Profissional Exemplo 2",
+      "conselho": "CRP",
+      "conselho_numero": "00/111111",
+      "conselho_uf": "SP",
+      "cep": "11111111",
+      "endereco": "AV EXEMPLO",
+      "numero": "1",
+      "complemento": "SALA 1",
+      "bairro": "BAIRRO",
+      "municipio": "Sao Paulo",
+      "uf": "SP"
+    }
+  }
+}

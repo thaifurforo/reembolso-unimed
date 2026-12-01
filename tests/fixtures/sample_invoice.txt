@@ -1,0 +1,43 @@
+PREFEITURA DO MUNICIPIO DE SAO PAULO
+SECRETARIA MUNICIPAL DA FAZENDA
+NOTA FISCAL ELETRONICA DE SERVICOS - NFS-e
+RPS N 10000 Serie 11, emitido em 19/11/2025
+
+Numero da Nota
+00004108
+Data e Hora de Emissao
+19/11/2025 18:09:17
+Codigo de Verificacao
+ABCD-EFGH
+
+PRESTADOR DE SERVICOS
+
+CPF/CNPJ: 00.000.000/0001-00
+
+Inscricao Municipal: 0.000.000-0
+
+Nome/Razao Social: CLINICA EXEMPLO LTDA
+
+Endereco: RUA EXEMPLO 100 - CENTRO - CEP: 00000-000
+
+Municipio: Sao Paulo
+
+UF: SP
+
+TOMADOR DE SERVICOS
+Nome/Razao Social: BENEFICIARIO A CPF/CNPJ: 000.000.000-00 Endereco: ---Municipio: Cidade
+
+DISCRIMINACAO DE SERVICOS
+"Confirmo a presenca do paciente Beneficiario A (CPF 000.000.000-00), nos atendimentos que foram realizados de forma online atraves do software Google Meet Pro.
+
+Datas dos atendimentos:
+
+08 de Outubro de 2025 22 de Outubro de 2025
+
+Modalidade do tratamento: individual.
+
+Razao Social: CLINICA EXEMPLO LTDA CNPJ: 00.000.000/0001-00
+
+Informacoes do profissional que realizou os atendimentos: Nome: Profissional Exemplo / CRP: 06 Regiao - SP Numero do registro profissional: 00/000000" - Conforme Lei 12.741/2012, o percentual total de impostos incidentes neste servico prestado e de aproximadamente 14.33%
+
+VALOR TOTAL DO SERVICO = R$ 300,00
